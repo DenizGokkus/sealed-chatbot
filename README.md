@@ -43,3 +43,6 @@ sealed output + key + stamp → restore original answer
 ```bash
 python main.py
 
+
+#( `zendaya` is the safeword used to switch the chatbot between sealed mode and plain mode.)
+
